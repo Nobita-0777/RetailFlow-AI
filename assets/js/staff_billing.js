@@ -1,5 +1,5 @@
 /* RETAILFLOW AI — STAFF BILLING JS (v2) */
-console.log("staff-billing.js v2 loaded");
+console.log("staff_billing.js v2 loaded");
 
 let products = JSON.parse(localStorage.getItem('products')) || [];
 let customers = JSON.parse(localStorage.getItem('customers')) || [];

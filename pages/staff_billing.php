@@ -1221,7 +1221,7 @@ $grand = $subtotal + $gst;
             <button class="modal-close" onclick="document.getElementById('invoiceModal').style.display='none'"><i class="fas fa-times"></i></button>
             <div class="invoice-header">
                 <h2>RetailFlow AI</h2>
-                <p>ASM CS IT College, Pimpari</p>
+                <p>ASM CS IT College, Pimpri</p>
                 <p>Invoice: <?php echo $invoice_data['invoice_no']; ?></p>
                 <p>Date: <?php echo $invoice_data['date']; ?></p>
             </div>

@@ -1,5 +1,5 @@
 /* RETAILFLOW AI — AI FORECAST MODULE JS (v2 — NO AUTH CHECKS) */
-console.log("ai-forecast.js v2 loaded — no redirects enabled");
+console.log("ai_forecast.js v2 loaded — no redirects enabled");
 
 let products = JSON.parse(localStorage.getItem('products')) || [];
 let bills = JSON.parse(localStorage.getItem('bills')) || [];

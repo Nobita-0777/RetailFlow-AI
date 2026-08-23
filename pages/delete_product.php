@@ -1,9 +1,13 @@
 <?php
 include '../includes/db.php';
-include '../includes/auth_check.php';
-if ($_SESSION['role'] != 'admin') { header('Location: products.php'); exit; }
+if (!isset($_SESSION['user_id']) || $_SESSION['role'] != 'admin') {
+    header("Location: ../index.php");
+    exit();
+}
 $id = intval($_GET['id'] ?? 0);
-mysqli_query($conn, "DELETE FROM products WHERE id=$id");
-header('Location: products.php');
-exit;
+$stmt = $conn->prepare("DELETE FROM products WHERE id = ?");
+$stmt->bind_param("i", $id);
+$stmt->execute();
+header("Location: products.php?msg=Product deleted");
+exit();
 ?>

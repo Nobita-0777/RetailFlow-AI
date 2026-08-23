@@ -127,7 +127,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             padding: 12px;
             background: rgba(229, 9, 20, 0.1);
             border-radius: 8px;
-            border: 1px solid rgba(229, 9, 20, 0.3);
+            border: 1px solid #e50914;
         }
         .hint-box { margin-top: 25px; padding-top: 20px; border-top: 1px solid #1f1f1f; }
         .hint-box p { font-size: 12px; color: #666; line-height: 1.8; }

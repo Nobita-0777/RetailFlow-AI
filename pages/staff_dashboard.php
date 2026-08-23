@@ -93,7 +93,7 @@ if ($res) {
         * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
         
         :root {
-            --primary: #ff4444;
+            --primary: #fb0303;
             --primary-glow: rgba(255, 68, 68, 0.3);
             --secondary: #0096ff;
             --success: #00e664;
@@ -121,7 +121,7 @@ if ($res) {
         .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 40px; padding-bottom: 25px; border-bottom: 1px solid var(--border); }
         .brand-logo { 
             width: 45px; height: 45px; 
-            background: linear-gradient(135deg, #ff4444, #cc0000); 
+            background: linear-gradient(135deg, #f70000, #cc0000); 
             border-radius: 50%; 
             display: flex; align-items: center; justify-content: center; 
             font-weight: 800; color: white; font-size: 16px; 
@@ -133,7 +133,7 @@ if ($res) {
             50% { box-shadow: 0 0 35px rgba(255, 68, 68, 0.6); }
         }
         .brand-text h3 { font-size: 18px; color: #fff; font-weight: 700; }
-        .brand-text span { font-size: 11px; color: #ff4444; letter-spacing: 2px; text-transform: uppercase; font-weight: 600; }
+        .brand-text span { font-size: 11px; color: #fb0000; letter-spacing: 2px; text-transform: uppercase; font-weight: 600; }
         .nav-item { 
             display: flex; align-items: center; gap: 14px; 
             padding: 14px 18px; margin-bottom: 6px; 
@@ -141,16 +141,16 @@ if ($res) {
             text-decoration: none; transition: all 0.3s; 
             font-size: 14px; font-weight: 500; 
         }
-        .nav-item:hover { background: rgba(255, 68, 68, 0.08); color: #ff4444; }
+        .nav-item:hover { background: rgba(255, 68, 68, 0.08); color: #fb0505; }
         .nav-item.active { 
             background: rgba(255, 68, 68, 0.12); 
-            color: #ff4444; 
+            color: #fd0404; 
             box-shadow: 0 0 15px rgba(255, 68, 68, 0.1); 
             border: 1px solid rgba(255, 68, 68, 0.15); 
         }
         .nav-item i { font-size: 18px; width: 24px; text-align: center; }
         .logout-btn { margin-top: 30px; padding-top: 20px; border-top: 1px solid var(--border); }
-        .logout-btn .nav-item { color: #ff5555; }
+        .logout-btn .nav-item { color: #fe0202; }
         
         .main-content { 
             margin-left: 270px; 
@@ -228,7 +228,7 @@ if ($res) {
             position: absolute; 
             top: 0; left: 0; 
             width: 100%; height: 3px; 
-            background: linear-gradient(90deg, #ff4444, #cc0000); 
+            background: linear-gradient(90deg, #fd0303, #cc0000); 
             opacity: 0; 
             transition: opacity 0.3s; 
         }
@@ -264,7 +264,7 @@ if ($res) {
         
         .card-icon.red { 
             background: linear-gradient(135deg, rgba(255,68,68,0.15), rgba(255,68,68,0.05)); 
-            color: #ff4444; 
+            color: #f80404; 
             box-shadow: 0 4px 15px rgba(255,68,68,0.15);
         }
         .card-icon.green { 
@@ -377,7 +377,7 @@ if ($res) {
         
         .data-table th { 
             background: rgba(255, 68, 68, 0.06); 
-            color: #ff4444; 
+            color: #fc0202; 
             padding: 14px 16px; 
             text-align: left; 
             font-weight: 600; 
@@ -462,7 +462,7 @@ if ($res) {
         
         .stock-icon.critical {
             background: rgba(255, 68, 68, 0.1);
-            color: #ff4444;
+            color: #fb0202;
         }
         
         .stock-icon.warning {
@@ -488,7 +488,7 @@ if ($res) {
         .stock-count {
             font-size: 18px;
             font-weight: 700;
-            color: #ff4444;
+            color: #fc0303;
         }
         
         /* Quick Actions */
@@ -530,7 +530,7 @@ if ($res) {
             transition: opacity 0.3s;
         }
         
-        .action-card:nth-child(1)::before { background: linear-gradient(90deg, #ff4444, #ff8888); }
+        .action-card:nth-child(1)::before { background: linear-gradient(90deg, #f90202, #f90101); }
         .action-card:nth-child(2)::before { background: linear-gradient(90deg, #0096ff, #00c3ff); }
         .action-card:nth-child(3)::before { background: linear-gradient(90deg, #00e664, #00ff88); }
         
@@ -557,7 +557,7 @@ if ($res) {
             transform: scale(1.1);
         }
         
-        .action-icon.red { background: rgba(255,68,68,0.1); color: #ff4444; }
+        .action-icon.red { background: rgba(255,68,68,0.1); color: #fa0101; }
         .action-icon.blue { background: rgba(0,150,255,0.1); color: #0096ff; }
         .action-icon.green { background: rgba(0,230,100,0.1); color: #00e664; }
         
@@ -805,12 +805,12 @@ if ($res) {
                 datasets: [{
                     label: 'Sales (Rs)',
                     data: <?php echo json_encode(array_column($daily_sales, 'total')); ?>,
-                    borderColor: '#ff4444',
+                    borderColor: '#fb0505',
                     backgroundColor: gradient,
                     borderWidth: 3,
                     tension: 0.4,
                     fill: true,
-                    pointBackgroundColor: '#ff4444',
+                    pointBackgroundColor: '#fd0202',
                     pointBorderColor: '#fff',
                     pointBorderWidth: 2,
                     pointRadius: 5,
@@ -832,7 +832,7 @@ if ($res) {
                     },
                     tooltip: {
                         backgroundColor: 'rgba(17, 17, 17, 0.95)',
-                        titleColor: '#ff4444',
+                        titleColor: '#f90202',
                         bodyColor: '#fff',
                         borderColor: 'rgba(255, 68, 68, 0.3)',
                         borderWidth: 1,

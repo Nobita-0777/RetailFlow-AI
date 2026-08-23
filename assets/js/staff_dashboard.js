@@ -1,5 +1,5 @@
 /* RETAILFLOW AI — STAFF DASHBOARD JS (v2 — FIXED) */
-console.log("staff-dashboard.js v2 loaded");
+console.log("staff_dashboard.js v2 loaded");
 
 document.addEventListener('DOMContentLoaded', function() {
     
